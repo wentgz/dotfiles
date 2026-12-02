@@ -29,6 +29,7 @@ local selected_scheme = 'Zenburn (Gogh)'
 local light_schemes = {
   ['iceberg-light'] = true,
   ['zenbones'] = true,
+  ['Github'] = true,
 }
 
 local dark_schemes = {
@@ -51,13 +52,16 @@ assert(selected, 'Cannot find colorscheme: ' .. selected_scheme)
 --             '#1d5573', '#7b3b70', '#2b747c', '#4f5e68' }
 
 if light_schemes[selected_scheme] then
-  selected.ansi[3] = '#51af4e'
-  selected.ansi[5] = '#12405a'
-  selected.brights[5] = '#197eb4'
+  selected.ansi[3] = '#82bd44'
+  selected.ansi[4] = '#a37d29'
+  selected.ansi[5] = '#0d3349'
+  selected.brights[3] = '#28571a'
+  selected.brights[5] = '#065079'
+  selected.brights[7] = '#3b97a1'
 elseif dark_schemes[selected_scheme] then
   selected.ansi[2] = '#f7937a'
-  selected.ansi[3] = '#3e962e'
-  selected.ansi[5] = '#b3b3df'
+  selected.ansi[3] = '#56c443'
+  selected.ansi[5] = '#f9f9fd'
 end
 
 local custom_scheme = selected_scheme .. '-custom'
