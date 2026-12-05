@@ -89,10 +89,8 @@ set cursorline
 " =============================================================================
 
 " Use SGR mouse reporting when running inside screen or tmux.
-if !has('gui_running') && &term =~# '^\%(screen\|tmux\)'
-  set ttymouse=sgr
-endif
 
+set ttymouse=sgr
 
 " =============================================================================
 " File type settings
