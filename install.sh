@@ -44,12 +44,12 @@ log_section() {
 }
 
 usage() {
-  printf 'Usage: %s [-v|--vim-plug]\n' "$0"
+  printf 'Usage: %s [-vpl|--vim-plug]\n' "$0"
 }
 
 for arg in "$@"; do
   case "$arg" in
-    -v|--vim-plug)
+    -vpl|--vim-plug)
       INSTALL_VIM_PLUG=true
       ;;
     -h|--help)
