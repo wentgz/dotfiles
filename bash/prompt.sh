@@ -41,7 +41,7 @@ __git_branch() {
     git rev-parse --short HEAD 2>/dev/null
   )
 
-  [[ -n $branch ]] && printf '(%s)' "$branch"
+  [[ -n $branch ]] && printf '[%s]' "$branch"
 }
 
 # Save the previous command's exit code
