@@ -67,7 +67,7 @@ esac
 PS1=''
 
 PS1+="${C_BRIGHT_GREEN}"'\u'"${C_BRIGHT_WHITE}"':'
-PS1+="${C_RESET}"'exit['"${C_RED}"'${exit_c}'"${C_RESET}"']'"${C_BRIGHT_WHITE}"':'
+PS1+="${C_RESET}"'exit['"${C_YELLOW}"'${exit_c}'"${C_RESET}"']'"${C_BRIGHT_WHITE}"':'
 PS1+="${C_BRIGHT_BLUE}"'\W'"${C_RESET}"
 PS1+="${C_BRIGHT_WHITE}"'$(\__git_branch)'"${C_RESET}"
 PS1+="${C_BRIGHT_WHITE}"'\n$ '"${C_RESET}"
