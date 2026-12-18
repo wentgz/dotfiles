@@ -41,7 +41,7 @@ __git_branch() {
     git rev-parse --short HEAD 2>/dev/null
   )
 
-  [[ -n $branch ]] && printf ':%s' "$branch"
+  [[ -n $branch ]] && printf ':(%s)' "$branch"
 }
 
 # Save the previous command's exit code
@@ -66,8 +66,8 @@ esac
 # Main prompt
 PS1=''
 
-PS1+="${C_BRIGHT_GREEN}"'\u'"${C_BRIGHT_WHITE}"':'
-PS1+="${C_RESET}"'exit['"${C_YELLOW}"'${exit_c}'"${C_RESET}"']'"${C_BRIGHT_WHITE}"':'
-PS1+="${C_BRIGHT_BLUE}"'\W'"${C_RESET}"
+PS1+="${C_BRIGHT_GREEN}"'\u'
+PS1+="${C_BRIGHT_WHITE}"':'"${C_RESET}"'['"${C_YELLOW}"'${exit_c}'"${C_RESET}"']'
+PS1+="${C_BRIGHT_WHITE}"':'"${C_BRIGHT_BLUE}"'\w'"${C_RESET}"
 PS1+="${C_BRIGHT_WHITE}"'$(\__git_branch)'"${C_RESET}"
-PS1+="${C_BRIGHT_WHITE}"'\n$ '"${C_RESET}"
+PS1+="${C_BRIGHT_WHITE}"':'"${C_BRIGHT_CYAN}"'$'"${C_RESET}"' '
