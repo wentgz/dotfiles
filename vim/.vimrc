@@ -5,6 +5,7 @@ set incsearch
 set hlsearch
 set ignorecase
 set smartcase
+set shortmess-=S
 
 " Indentation
 set shiftwidth=2
@@ -19,7 +20,8 @@ set cursorline
 set scrolloff=10
 set showcmd
 set showmatch
-set laststatus=2
+set laststatus=0
+set noruler
 
 " Behavior
 set nobackup
@@ -34,10 +36,6 @@ set ttymouse=sgr
 set foldmethod=indent
 set foldlevel=99
 
-" Theme
-set background=dark
-colorscheme lucius " From https://github.com/jonathanfilip/vim-lucius
-
 " <Leader>g: Show file name, cursor position, and file progress.
 nnoremap <leader>g 1<C-g>
 
@@ -50,8 +48,15 @@ nnoremap <Esc><Esc> :nohlsearch<CR>
 " <Leader>0: Remove leading whitespace from selected lines.
 xnoremap <leader>0 :s/^\s*//<CR>
 
-" <Leader>t: Open a terminal in a Vim window.
-nnoremap <leader>t :terminal<CR>
+" Plugins
+call plug#begin()
 
-" Go command
-command! GoRun write | execute '!go run ' . shellescape(expand('%:p'))
+  Plug 'jonathanfilip/vim-lucius'
+  Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
+  Plug 'junegunn/fzf.vim'
+  
+call plug#end()
+
+" Theme
+set background=dark
+colorscheme lucius
