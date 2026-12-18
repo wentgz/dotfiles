@@ -36,7 +36,7 @@ set foldlevel=99
 
 " Theme
 set background=dark
-colorscheme zenburn
+colorscheme lucius " From https://github.com/jonathanfilip/vim-lucius
 
 " <Leader>g: Show file name, cursor position, and file progress.
 nnoremap <leader>g 1<C-g>
